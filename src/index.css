@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* 70% Fondo - Champán/Arena muy suave */
+    --background: 38 31% 96%; /* #FAF7F2 */
+    --foreground: 155 49% 9%; /* #0C231A - Verde bosque profundo */
+
+    /* Tarjetas y componentes se funden con el fondo */
+    --card: 38 31% 96%;
+    --card-foreground: 155 49% 9%;
+
+    --popover: 38 31% 96%;
+    --popover-foreground: 155 49% 9%;
+
+    /* 10% Acentos - Oro Metálico Cálido */
+    --primary: 36 37% 64%; /* #C5A880 - Oro */
+    --primary-foreground: 38 31% 96%;
+
+    /* 20% Autoridad/Textos secundarios */
+    --secondary: 155 49% 9%;
+    --secondary-foreground: 38 31% 96%;
+
+    --muted: 38 20% 90%;
+    --muted-foreground: 155 20% 30%;
+
+    --accent: 36 37% 64%;
+    --accent-foreground: 38 31% 96%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    /* Bordes casi invisibles para mantener la inmersión */
+    --border: 38 20% 91%;
+    --input: 38 20% 91%;
+    --ring: 36 37% 64%;
+
+    --radius: 1.5rem;
+
+    /* Custom luxury tokens */
+    --luxury-cream: 38 31% 96%;
+    --luxury-black: 155 49% 9%;
+    --luxury-gold: 36 37% 64%;
+    --luxury-green: 155 49% 9%;
+    --luxury-white: 0 0% 100%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(180deg, transparent 0%, hsl(155 49% 9% / 0.1) 100%);
+    --gradient-card: linear-gradient(180deg, transparent 0%, hsl(155 49% 9% / 0.03) 100%);
+
+    /* Shadows */
+    --shadow-elegant: 0 20px 40px -15px hsl(155 49% 9% / 0.05);
+    --shadow-card: 0 10px 30px -10px hsl(155 49% 9% / 0.03);
+
+    --sidebar-background: 38 31% 96%;
+    --sidebar-foreground: 155 49% 9%;
+    --sidebar-primary: 36 37% 64%;
+    --sidebar-primary-foreground: 38 31% 96%;
+    --sidebar-accent: 38 20% 90%;
+    --sidebar-accent-foreground: 155 49% 9%;
+    --sidebar-border: 38 20% 91%;
+    --sidebar-ring: 36 37% 64%;
+  }
+
+  .dark {
+    --background: 155 49% 6%; /* #06120D */
+    --foreground: 38 31% 96%;
+
+    --card: 155 49% 6%;
+    --card-foreground: 38 31% 96%;
+
+    --popover: 155 49% 6%;
+    --popover-foreground: 38 31% 96%;
+
+    --primary: 36 37% 64%;
+    --primary-foreground: 155 49% 6%;
+
+    --secondary: 38 31% 96%;
+    --secondary-foreground: 155 49% 6%;
+
+    --muted: 155 30% 12%;
+    --muted-foreground: 38 20% 70%;
+
+    --accent: 36 37% 64%;
+    --accent-foreground: 155 49% 6%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 155 30% 12%;
+    --input: 155 30% 12%;
+    --ring: 36 37% 64%;
+
+    --sidebar-background: 155 49% 6%;
+    --sidebar-foreground: 38 31% 96%;
+    --sidebar-primary: 36 37% 64%;
+    --sidebar-primary-foreground: 155 49% 6%;
+    --sidebar-accent: 155 30% 12%;
+    --sidebar-accent-foreground: 38 31% 96%;
+    --sidebar-border: 155 30% 12%;
+    --sidebar-ring: 36 37% 64%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply text-foreground font-sans antialiased relative min-h-screen overflow-x-hidden;
+    /* Degradado inmersivo continuo y fino, libre de cortes visuales */
+    background: radial-gradient(circle at 10% 20%, rgb(250, 247, 242) 0%, rgb(246, 241, 235) 30%, rgb(242, 237, 231) 60%, rgb(244, 247, 242) 90%, rgb(247, 243, 235) 100%);
+  }
+
+  /* Textura de papel / grano fino analógico continuo */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 9999;
+    pointer-events: none;
+    opacity: 0.015;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  }
+
+  .dark body {
+    background: radial-gradient(circle at 10% 20%, rgb(10, 26, 18) 0%, rgb(6, 18, 13) 40%, rgb(4, 12, 9) 100%);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+
+  ::selection {
+    @apply bg-primary text-primary-foreground;
+  }
+}
+
+@layer components {
+  .luxury-container {
+    @apply max-w-[90rem] mx-auto px-6 md:px-12;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Cristal inmersivo premium ultra suave */
+  .glass-card-immersive {
+    @apply bg-white/35 dark:bg-black/25 backdrop-blur-xl border border-white/25 dark:border-white/5 shadow-elegant rounded-3xl transition-all duration-500;
+  }
+
+  .glass-card-immersive-hover {
+    @apply hover:bg-white/55 dark:hover:bg-black/35 hover:shadow-elegant hover:scale-[1.01] active:scale-[0.99] transition-all duration-500;
+  }
+}
+
+@layer utilities {
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Reveal animations */
+  .reveal-up {
+    @apply opacity-0 translate-y-[60px] transition-all duration-[1200ms];
+    transition-timing-function: cubic-bezier(0.2, 1, 0.3, 1);
+  }
+
+  .reveal-active {
+    @apply opacity-100 translate-y-0;
+  }
+
+  /* Line reveal */
+  .line-reveal {
+    @apply w-0 transition-all duration-[1500ms];
+    transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .line-reveal.active {
+    @apply w-full;
+  }
+
+  /* Mask reveal */
+  .mask-overlay {
+    @apply absolute inset-0 bg-background z-[2] transition-transform duration-[1200ms];
+    transition-timing-function: cubic-bezier(0.77, 0, 0.175, 1);
+    transform-origin: bottom;
+  }
+
+  .mask-reveal .mask-overlay {
+    transform: translateY(-100%);
+  }
+
+  /* Hover effects */
+  .hover-lift {
+    @apply transition-transform duration-500;
+  }
+
+  .hover-lift:hover {
+    @apply -translate-y-1;
+  }
+
+  .image-zoom {
+    @apply transition-transform;
+    transition-duration: 1500ms;
+  }
+
+  .group:hover .image-zoom {
+    @apply scale-105;
+  }
+}
