@@ -10,7 +10,7 @@ import { useSiteUser } from '@/hooks/useSiteUser';
 
 const Index = () => {
   const { site } = useSiteUser();
-  const siteName = site?.site_name ?? 'AM Bienes Raíces';
+  const siteName = site?.site_name ?? 'Agencia';
 
   return (
     <>
@@ -18,7 +18,7 @@ const Index = () => {
         <title>{siteName} | Inversiones Inmobiliarias y Remates Bancarios Adjudicados</title>
         <meta
           name="description"
-          content={`Sitio oficial de ${siteName} de Alejandra Meléndez. Encuentra las mejores oportunidades en remates bancarios adjudicados con sentencia firme y preventas exclusivas.`}
+          content={`Sitio oficial de ${siteName} de Asesor Demo. Encuentra las mejores oportunidades en remates bancarios adjudicados con sentencia firme y preventas exclusivas.`}
         />
         <link rel="canonical" href={window.location.origin} />
       </Helmet>

@@ -39,7 +39,7 @@ const AmContactSection = () => {
     e.preventDefault();
     
     // Generate prefilled WhatsApp message
-    const waText = `Hola Alejandra, me interesa contactarte desde tu web.\n\n*Nombre:* ${formData.nombre}\n*Correo:* ${formData.email}\n*Teléfono:* ${formData.telefono}\n*Interés:* ${
+    const waText = `Hola Asesor Demo, me interesa contactarte desde tu web.\n\n*Nombre:* ${formData.nombre}\n*Correo:* ${formData.email}\n*Teléfono:* ${formData.telefono}\n*Interés:* ${
       formData.tipoInversion === 'remate' ? 'Remates Bancarios' : formData.tipoInversion === 'preventa' ? 'Preventas Exclusivas' : 'Asesoría General'
     }\n*Mensaje:* ${formData.mensaje}`;
     
@@ -107,7 +107,7 @@ const AmContactSection = () => {
               </a>
 
               <a
-                href="https://www.instagram.com/am_bienes_raicesmx/"
+                href="#"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-4 group p-1 w-fit"
@@ -117,7 +117,7 @@ const AmContactSection = () => {
                 </div>
                 <div>
                   <p className="text-[9px] uppercase tracking-wider text-foreground/45 font-bold">Instagram</p>
-                  <p className="text-xs md:text-sm font-semibold text-foreground group-hover:text-primary transition-colors mt-0.5">@am_bienes_raicesmx</p>
+                  <p className="text-xs md:text-sm font-semibold text-foreground group-hover:text-primary transition-colors mt-0.5">@agencia</p>
                 </div>
               </a>
 
@@ -127,7 +127,7 @@ const AmContactSection = () => {
                 </div>
                 <div>
                   <p className="text-[9px] uppercase tracking-wider text-foreground/45 font-bold">Correo Electrónico</p>
-                  <p className="text-xs md:text-sm font-semibold text-foreground mt-0.5">contacto@alejandramelendez.com</p>
+                  <p className="text-xs md:text-sm font-semibold text-foreground mt-0.5">contacto@agencia.com</p>
                 </div>
               </div>
 
@@ -155,7 +155,7 @@ const AmContactSection = () => {
                   </div>
                   <h3 className="text-2xl font-normal text-foreground">¡Solicitud Enviada!</h3>
                   <p className="text-xs text-foreground/60 max-w-sm font-medium">
-                    Hemos abierto tu chat de WhatsApp con Alejandra Meléndez para brindarte atención inmediata. Nos pondremos en contacto contigo a la brevedad.
+                    Hemos abierto tu chat de WhatsApp con Asesor Demo para brindarte atención inmediata. Nos pondremos en contacto contigo a la brevedad.
                   </p>
                 </div>
               ) : (

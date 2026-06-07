@@ -217,7 +217,7 @@ const MapPage = () => {
     [filtered]
   );
 
-  const siteName = site?.site_name ?? 'AM Bienes Raíces';
+  const siteName = site?.site_name ?? 'Agencia';
 
   return (
     <>

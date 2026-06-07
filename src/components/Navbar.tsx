@@ -72,12 +72,12 @@ const Navbar = () => {
           >
             <div className="flex items-center justify-center w-10 h-10 rounded-full border border-primary/30 group-hover:border-primary/80 transition-colors bg-white/20 dark:bg-black/10">
               <span className="font-serif text-xl font-normal text-primary tracking-tighter group-hover:scale-105 transition-transform duration-500">
-                AM
+                AG
               </span>
             </div>
             <div className="flex flex-col border-l border-foreground/15 pl-3">
               <span className="font-serif text-xs md:text-sm tracking-[0.2em] font-semibold text-foreground leading-none">
-                ALEJANDRA MELÉNDEZ
+                ASESOR DEMO
               </span>
               <span className="text-[7.5px] tracking-[0.28em] text-foreground/50 font-bold uppercase leading-none mt-1">
                 BIENES RAÍCES
@@ -149,7 +149,7 @@ const Navbar = () => {
           <div>
             <div className="flex justify-between items-center mb-12">
               <div className="flex items-center gap-2">
-                <span className="font-serif text-lg font-normal text-primary tracking-tight">AM</span>
+                <span className="font-serif text-lg font-normal text-primary tracking-tight">AG</span>
                 <span className="text-[10px] uppercase tracking-[0.2em] font-bold text-foreground/40">Menú</span>
               </div>
               <button
@@ -192,7 +192,7 @@ const Navbar = () => {
               <ArrowRight className="w-3.5 h-3.5" />
             </Link>
             <p className="text-[9px] uppercase tracking-widest text-center text-foreground/45">
-              © {new Date().getFullYear()} AM Bienes Raíces
+              © {new Date().getFullYear()} Agencia
             </p>
           </div>
         </div>

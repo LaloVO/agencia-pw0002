@@ -38,11 +38,11 @@ const Footer = () => {
               className="flex items-center gap-3 w-fit"
             >
               <div className="flex items-center justify-center w-12 h-12 rounded-full border border-primary/45 bg-white/20 dark:bg-black/10">
-                <span className="font-serif text-2xl font-normal text-primary tracking-tighter">AM</span>
+                <span className="font-serif text-2xl font-normal text-primary tracking-tighter">AG</span>
               </div>
               <div className="flex flex-col border-l border-foreground/15 pl-3">
                 <span className="font-serif text-sm tracking-[0.2em] font-semibold text-foreground leading-none">
-                  ALEJANDRA MELÉNDEZ
+                  ASESOR DEMO
                 </span>
                 <span className="text-[8px] tracking-[0.28em] text-foreground/50 font-bold uppercase leading-none mt-1.5">
                   BIENES RAÍCES
@@ -117,11 +117,11 @@ const Footer = () => {
                 className="flex items-center gap-2.5 text-foreground/70 hover:text-primary transition-colors"
               >
                 <Instagram className="w-4 h-4 text-primary" />
-                <span>@am_bienes_raicesmx</span>
+                <span>@agencia</span>
               </a>
               <div className="flex items-center gap-2.5 text-foreground/70">
                 <Mail className="w-4 h-4 text-primary" />
-                <span>contacto@alejandramelendez.com</span>
+                <span>contacto@agencia.com</span>
               </div>
             </div>
           </div>
@@ -131,7 +131,7 @@ const Footer = () => {
         {/* Footer Bottom Bar (Zero lines, clean spaces) */}
         <div className="pt-10 flex flex-col sm:flex-row justify-between items-center gap-6 border-t border-foreground/5 text-[9px] uppercase tracking-[0.15em] text-foreground/50 font-bold">
           <div className="flex flex-col sm:flex-row sm:gap-6 items-center gap-2">
-            <span>© {new Date().getFullYear()} AM Bienes Raíces</span>
+            <span>© {new Date().getFullYear()} Agencia</span>
             <span className="hidden sm:inline text-foreground/20">|</span>
             <span className="hover:text-primary cursor-pointer transition-colors">Aviso de Privacidad</span>
           </div>

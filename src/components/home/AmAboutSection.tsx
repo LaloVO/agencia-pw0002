@@ -66,7 +66,7 @@ const AmAboutSection = () => {
               }}
             >
               <span className="font-serif text-8xl font-light text-primary group-hover:scale-105 transition-transform duration-700">
-                AM
+                AG
               </span>
               
               {/* Floating badges around the monogram circle */}
@@ -101,7 +101,7 @@ const AmAboutSection = () => {
                 Trayectoria Profesional
               </p>
               <h2 className="text-4xl md:text-6xl font-normal leading-tight text-foreground">
-                Alejandra Meléndez
+                Asesor Demo
               </h2>
               <h3 className="font-serif text-xl md:text-2xl text-foreground/60 italic font-light leading-normal">
                 "Mi compromiso es blindar tu capital y guiarte hacia decisiones financieras inteligentes."
@@ -116,7 +116,7 @@ const AmAboutSection = () => {
                 Mi especialidad radica en la estructuración comercial y análisis jurídico de <strong>Remates Bancarios Adjudicados</strong> y preventas exclusivas. Me aseguro personalmente de realizar un filtrado legal riguroso directo en los juzgados antes de presentar cualquier oportunidad, garantizando que cada propiedad cuente con sentencia firme.
               </p>
               <p>
-                A través de AM Bienes Raíces, te ofrezco un servicio de intermediación y asesoría premium, basado en la transparencia absoluta, el profesionalismo y la seguridad jurídica total.
+                A través de Agencia, te ofrezco un servicio de intermediación y asesoría premium, basado en la transparencia absoluta, el profesionalismo y la seguridad jurídica total.
               </p>
             </div>
 

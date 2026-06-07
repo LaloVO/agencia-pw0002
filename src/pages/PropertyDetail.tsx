@@ -17,10 +17,10 @@ const PropertyDetail = () => {
     enabled: !!id,
   });
 
-  const whatsappNumber = user?.telefono_usuario?.replace(/\D/g, '') || '523351175347';
+  const whatsappNumber = user?.telefono_usuario?.replace(/\D/g, '') || '5210000000000';
   const whatsappMsg = property
-    ? encodeURIComponent(`Hola Alejandra, me interesa la propiedad: ${property.nombre} (ID: ${property.id})`)
-    : encodeURIComponent('Hola Alejandra, me interesa contactarte para recibir asesoría inmobiliaria.');
+    ? encodeURIComponent(`Hola Asesor Demo, me interesa la propiedad: ${property.nombre} (ID: ${property.id})`)
+    : encodeURIComponent('Hola Asesor Demo, me interesa contactarte para recibir asesoría inmobiliaria.');
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappMsg}`;
 
   if (isLoading) {
@@ -69,7 +69,7 @@ const PropertyDetail = () => {
   const mainImage = images[0]?.image_url ?? 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=1200&auto=format&fit=crop';
   const badge = property.id_tipo_accion === 2 ? 'Renta' : 'Venta';
   const location = [property.colonia, property.direccion].filter(Boolean).join(', ');
-  const siteName = site?.site_name ?? 'AM Bienes Raíces';
+  const siteName = site?.site_name ?? 'Agencia';
 
   return (
     <>
@@ -108,7 +108,7 @@ const PropertyDetail = () => {
               ))}
               {images.length < 2 && (
                 <div className="aspect-[4/3] flex-1 bg-primary/5 flex items-center justify-center">
-                  <span className="font-serif text-sm italic text-primary">AM Bienes Raíces</span>
+                  <span className="font-serif text-sm italic text-primary">Agencia</span>
                 </div>
               )}
             </div>
@@ -204,10 +204,10 @@ const PropertyDetail = () => {
                 {/* Agent Detail */}
                 <div className="flex items-center gap-3.5 pt-4 border-t border-foreground/5">
                   <div className="w-12 h-12 rounded-full border border-primary/30 flex items-center justify-center font-serif text-xl text-primary bg-primary/5 shrink-0">
-                    AM
+                    AG
                   </div>
                   <div>
-                    <p className="font-sans font-bold text-xs uppercase tracking-wider text-foreground">Alejandra Meléndez</p>
+                    <p className="font-sans font-bold text-xs uppercase tracking-wider text-foreground">Asesor Demo</p>
                     <p className="text-[10px] text-foreground/45 font-semibold mt-0.5">Asesor Inmobiliario Premium</p>
                   </div>
                 </div>
